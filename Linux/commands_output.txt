@@ -1,30 +1,32 @@
-total 68
-drwxr-x--- 9 bhavyaa bhavyaa 4096 Dec  4 17:50 .
-drwxr-xr-x 3 root    root    4096 Oct 30 15:57 ..
--rw------- 1 bhavyaa bhavyaa 8594 Dec  4 17:49 .bash_history
--rw-r--r-- 1 bhavyaa bhavyaa  220 Oct 30 15:57 .bash_logout
--rw-r--r-- 1 bhavyaa bhavyaa 3771 Oct 30 15:57 .bashrc
-drwxr-x--- 4 bhavyaa bhavyaa 4096 Oct 30 15:58 .cache
-drwxr-x--- 3 bhavyaa bhavyaa 4096 Oct 30 15:58 .config
--rw-r--r-- 1 bhavyaa bhavyaa   79 Nov  6 18:30 .gitconfig
-drwxr-xr-x 2 bhavyaa bhavyaa 4096 Oct 30 15:58 .landscape
-drwx------ 3 bhavyaa bhavyaa 4096 Nov  3 05:41 .local
--rw-r--r-- 1 bhavyaa bhavyaa    0 Dec  4 17:27 .motd_shown
--rw-r--r-- 1 bhavyaa bhavyaa  807 Oct 30 15:57 .profile
-drwxr-xr-x 8 bhavyaa bhavyaa 4096 Dec  4 17:50 DeveloperPortfolio
-drwxr-xr-x 2 bhavyaa bhavyaa 4096 Nov  6 18:25 backup
-drwxr-xr-x 4 bhavyaa bhavyaa 4096 Nov  6 14:05 cse103_lab
--rw-r--r-- 1 bhavyaa bhavyaa  108 Nov  3 05:49 demo.sh
+total 84
+drwxr-x--- 10 bhavyaa bhavyaa  4096 Dec  4 18:14 .
+drwxr-xr-x  3 root    root     4096 Oct 30 15:57 ..
+-rw-------  1 bhavyaa bhavyaa 19652 Dec  4 18:13 .bash_history
+-rw-r--r--  1 bhavyaa bhavyaa   220 Oct 30 15:57 .bash_logout
+-rw-r--r--  1 bhavyaa bhavyaa  3771 Oct 30 15:57 .bashrc
+drwxr-x---  4 bhavyaa bhavyaa  4096 Oct 30 15:58 .cache
+drwxr-x---  3 bhavyaa bhavyaa  4096 Oct 30 15:58 .config
+-rw-r--r--  1 bhavyaa bhavyaa    79 Nov  6 18:30 .gitconfig
+drwxr-xr-x  2 bhavyaa bhavyaa  4096 Oct 30 15:58 .landscape
+-rw-------  1 bhavyaa bhavyaa    20 Dec  4 17:54 .lesshst
+drwx------  3 bhavyaa bhavyaa  4096 Nov  3 05:41 .local
+-rw-r--r--  1 bhavyaa bhavyaa     0 Dec  4 17:27 .motd_shown
+-rw-r--r--  1 bhavyaa bhavyaa   807 Oct 30 15:57 .profile
+drwxr-xr-x  8 bhavyaa bhavyaa  4096 Dec  4 18:14 DeveloperPortfolio
+drwxr-xr-x  2 bhavyaa bhavyaa  4096 Dec  4 17:52 DeveloperPortfolio_Backups
+drwxr-xr-x  2 bhavyaa bhavyaa  4096 Nov  6 18:25 backup
+drwxr-xr-x  4 bhavyaa bhavyaa  4096 Nov  6 14:05 cse103_lab
+-rw-r--r--  1 bhavyaa bhavyaa   108 Nov  3 05:49 demo.sh
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  1.6  0.0  24156 15472 ?        Ss   17:50   0:01 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  17:50   0:00 /init
-root           3  0.0  0.0   3680  2224 hvc0     S+   17:50   0:00 init-watcher
-root           9  0.0  0.0   3820  2296 hvc0     Sl+  17:50   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          49  0.3  0.1  42480 17096 ?        S<s  17:50   0:00 /usr/lib/systemd/systemd-journald
-systemd+      84  0.2  0.0  22416 14480 ?        Ss   17:50   0:00 /usr/lib/systemd/systemd-resolved
-root          91  0.5  0.0  34948 12300 ?        Ss   17:50   0:00 /usr/lib/systemd/systemd-udevd
-root         114  0.1  0.0   2888  2012 ?        Ss   17:50   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         115  0.0  0.0   4472  3152 ?        Ss   17:50   0:00 /usr/sbin/cron -f -P
+root           1  0.7  0.0  24372 15424 ?        Ss   18:12   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  18:12   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   18:12   0:00 init-watcher
+root           9  0.0  0.0   3820  2292 hvc0     Sl+  18:12   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          52  0.1  0.1  42448 17512 ?        S<s  18:12   0:00 /usr/lib/systemd/systemd-journald
+systemd+      69  0.1  0.0  22416 14528 ?        Ss   18:12   0:00 /usr/lib/systemd/systemd-resolved
+root          91  0.3  0.0  34948 12304 ?        Ss   18:12   0:00 /usr/lib/systemd/systemd-udevd
+root         114  0.0  0.0   2888  2012 ?        Ss   18:12   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         115  0.0  0.0   4472  3192 ?        Ss   18:12   0:00 /usr/sbin/cron -f -P
 Filesystem      Size  Used Avail Use% Mounted on
 none            7.8G     0  7.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
@@ -48,5 +50,5 @@ none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           1.6G   12K  1.6G   1% /run/user/1000
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       566Mi        14Gi       4.1Mi       577Mi        14Gi
+Mem:            15Gi       556Mi        14Gi       4.1Mi       192Mi        14Gi
 Swap:          4.0Gi          0B       4.0Gi
