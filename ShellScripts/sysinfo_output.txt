@@ -2,11 +2,11 @@
 Name: Bhavya Srivastava | Roll No: 601730484 | Date: 
 ==========================================
 CPU Model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz | Cores: 8
-Memory: Total: 15Gi, Used: 559Mi
+Memory: Total: 15Gi, Used: 554Mi
 
 Top 3 Processes by CPU Usage:
     PID COMMAND         %CPU
-      1 systemd          0.7
+      1 systemd          0.4
     120 networkd-dispat  0.2
      91 systemd-udevd    0.2
 ==========================================
